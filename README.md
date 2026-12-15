@@ -1,6 +1,6 @@
 # PriorSL-DTI
 
-![Overview of the PriorSL-DTI architecture](assets/architecture.png)
+![Overview of the PriorSL-DTI architecture](assets/architecture.tif)
 
 PriorSL-DTI is a sequence-based framework for drug-target interaction prediction. It combines pretrained MoLFormer and ESM-2 representations with multi-scale convolution, then uses a protein pseudo-binding prior to guide feature modulation, local aggregation and long-range candidate selection. Alternating short-range dense attention (SDA) and long-range sparse attention (LSA) blocks integrate drug and protein information through bidirectional cross-attention. An adaptive calibration layer refines the updated representations, followed by attention pooling and complementary feature fusion for prediction.
 
